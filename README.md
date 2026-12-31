@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ziad Mohamed
 
-<!--
-**Bdjdb882/Bdjdb882** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at ERU and Back-End Developer focused on Python, Django, Django REST Framework, REST APIs and MySQL.
 
-Here are some ideas to get you started:
+## Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Little Lemon](https://github.com/Bdjdb882/Little_lemon_project) — a restaurant web application and REST API built with Django and Django REST Framework, with menu items, table bookings and token authentication.
+
+## Skills and Tools
+
+- Python
+- Django
+- Django REST Framework
+- REST APIs
+- MySQL
+- Git
+- GitHub
+- Jira
